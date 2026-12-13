@@ -26,7 +26,7 @@ function Card(props) {
         )}
         {discount ? <div className={styles.badge}>{discount}%</div> : null}
       </div>
-      <Link href={`/menu/${id}`}></Link>
+      <Link href={`/menu/${id}`}>See Details</Link>
     </div>
   );
 }
