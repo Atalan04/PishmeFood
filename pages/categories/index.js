@@ -2,10 +2,8 @@ import CategoriesPage from "@/components/templates/CategoriesPage";
 
 function Categories({ data }) {
   
-  // const { data } = props;
-  console.log(data);
 
-  return <CategoriesPage />;
+  return <CategoriesPage data={data}/>;
 }
 
 export default Categories;
@@ -41,8 +39,7 @@ export async function getServerSideProps(context) {
     
     
   });
-  console.log("query:", context.query);
-console.log("data is array?", Array.isArray(data), "count:", data.length);
+
   return {
     props: {
       data: filteredData,
