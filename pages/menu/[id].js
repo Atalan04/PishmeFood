@@ -14,7 +14,7 @@ function Details({ data }) {
 export default Details;
 
 export async function getStaticPaths() {
-  const res = await fetch("http://localhost:4000/data");
+  const res = await fetch(`${process.env.BASE_URL}`);
   const json = await res.json();
   const data = json.slice(0, 10);
   const paths = data.map((food) => ({
@@ -33,7 +33,7 @@ export async function getStaticProps(context) {
   } = context;
   console.log(id);
 
-  const res = await fetch(`http://localhost:4000/data/${id}`);
+  const res = await fetch(`${process.env.BASE_URL}/${id}`);
   const data = await res.json();
 
   if (!data.id) {
