@@ -19,6 +19,6 @@ export async function getStaticProps() {
     props: {
       data,
     },
-    revalidate: +process.env.REVALIDATE,
+    revalidate:+process.env.REVALIDATE,
   };
 }
