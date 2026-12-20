@@ -16,7 +16,6 @@ const geistMono = Geist_Mono({
 export default function Home() {
   return (
     <>
-      <h1>PishmeFood</h1>
       <HomePage/>
     </>
   );

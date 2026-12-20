@@ -14,7 +14,6 @@ export default Menu;
 export async function getStaticProps() {
   const res = await fetch(`${process.env.BASE_URL}`);
   const data = await res.json();
-  console.log(data);
 
   return {
     props: {

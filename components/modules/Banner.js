@@ -5,7 +5,7 @@ function Banner() {
   return (
     <div className={styles.container}>
       <div className={styles.left}>
-        <h2>BotoFood</h2>
+        <h2>PishmeFood</h2>
         <p>Food Delivery and Takeout!</p>
         <span>
           BotoFood is an online food ordering and delivery platform launched by
@@ -15,7 +15,7 @@ function Banner() {
         <Link href="/menu">See All</Link>
       </div>
       <div className={styles.right}>
-        <img src="/images/banner.png" alt="Food image"/>
+        <img src="/images/banner.png" alt="Food image" />
       </div>
     </div>
   );
